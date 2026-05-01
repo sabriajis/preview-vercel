@@ -17,7 +17,8 @@ export default function handler(req, res) {
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://nd-invitation.rf.gd/images/1.jpg">
 
-    <meta http-equiv="refresh" content="2; url=https://nd-invitation.rf.gd/undangan/${kode}">
+    <!-- Lebih cepat -->
+    <meta http-equiv="refresh" content="1; url=https://nd-invitation.rf.gd/undangan/${kode}">
 
     <style>
       body {
@@ -26,19 +27,19 @@ export default function handler(req, res) {
         display: flex;
         justify-content: center;
         align-items: center;
-        background: #0f172a;
-        color: white;
-        font-family: sans-serif;
+        background: #fdf6ec; /* cream */
+        color: #5c4b3b;
+        font-family: 'Segoe UI', sans-serif;
         flex-direction: column;
       }
 
       .spinner {
-        width: 50px;
-        height: 50px;
-        border: 5px solid rgba(255,255,255,0.2);
-        border-top: 5px solid #22c55e;
+        width: 45px;
+        height: 45px;
+        border: 4px solid rgba(92,75,59,0.2);
+        border-top: 4px solid #c8a97e; /* gold cream */
         border-radius: 50%;
-        animation: spin 1s linear infinite;
+        animation: spin 0.7s linear infinite;
         margin-bottom: 15px;
       }
 
@@ -47,8 +48,8 @@ export default function handler(req, res) {
       }
 
       .text {
-        opacity: 0.8;
         font-size: 14px;
+        opacity: 0.7;
       }
     </style>
   </head>
